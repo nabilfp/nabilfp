@@ -74,7 +74,7 @@
 
 <p align="center">
   <a href="mailto:nabillgithub@gmail.com"><img src="https://img.shields.io/badge/Gmail-nabillgithub@gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.instagram.com/naaaa.bl/"><img src="https://img.shields.io/badge/Instagram-naaaa.bl-E1306C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/nabilsmw/"><img src="https://img.shields.io/badge/Instagram-nabilsmw-E1306C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://github.com/nabilfp"><img src="https://img.shields.io/badge/GitHub-nabilfp-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
